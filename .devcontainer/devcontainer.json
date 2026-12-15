@@ -18,7 +18,8 @@
         "christian-kohler.path-intellisense",
         "usernamehw.errorlens",
         "streetsidesoftware.code-spell-checker",
-        "humao.rest-client"
+        "humao.rest-client",
+        "mhutchie.git-graph"
       ],
 
       "settings": {
